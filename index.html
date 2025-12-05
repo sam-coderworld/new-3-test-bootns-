@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vehicle Specs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="index.html">Vehicle specs</a>
+    <a href="truck-details.html">Truck details</a>
+    <a href="scooter-details.html">Scooter details</a>
+  </nav>
+
+  <h1 class="page-title">Create vehicle specs</h1>
+
+  <!-- Truck card -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Truck</div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Weight max (kg)</label>
+      <input class="input" type="number" placeholder="5000">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Dimensions</label>
+      <div class="row">
+        <input class="input" type="number" placeholder="H (cm)">
+        <input class="input" type="number" placeholder="L (cm)">
+        <input class="input" type="number" placeholder="W (cm)">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Load limit (%)</label>
+      <div class="slider-row">
+        <input type="range" min="0" max="100" value="80">
+        <div class="percent-box">80%</div>
+      </div>
+      <div class="helper">Limit % (recommended 80%)<br>Do not go above 80%</div>
+    </div>
+  </div>
+
+  <!-- Scooter card -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Scooter</div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Weight max (kg)</label>
+      <input class="input" type="number" placeholder="80">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Max number of packages</label>
+      <input class="input" type="number" placeholder="3">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Load limit (%)</label>
+      <div class="slider-row">
+        <input type="range" min="0" max="100" value="80">
+        <div class="percent-box">80%</div>
+      </div>
+      <div class="helper">Limit % (recommended 80%)<br>Do not go above 80%</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

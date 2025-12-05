@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Truck details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="index.html">Vehicle specs</a>
+    <a href="truck-details.html">Truck details</a>
+    <a href="scooter-details.html">Scooter details</a>
+  </nav>
+
+  <h1 class="page-title">Truck – full info</h1>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Truck</div>
+      <div class="pill">🔒 Under maintenance</div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Weight max (kg)</label>
+      <input class="input" type="number" placeholder="5000">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Dimensions</label>
+      <div class="row">
+        <input class="input" type="number" placeholder="H (cm)">
+        <input class="input" type="number" placeholder="L (cm)">
+        <input class="input" type="number" placeholder="W (cm)">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Load limit (%)</label>
+      <div class="slider-row">
+        <input type="range" min="0" max="100" value="80">
+        <div class="percent-box">80%</div>
+      </div>
+      <div class="helper">Limit % (recommended 80%)<br>Do not go above 80%</div>
+    </div>
+
+    <div class="form-group row">
+      <div>
+        <label class="label">⛽ Fuel type</label>
+        <select class="select">
+          <option>Diesel</option>
+          <option>Petrol</option>
+          <option>Electric</option>
+          <option>Hybrid</option>
+        </select>
+      </div>
+      <div>
+        <label class="label">⚙️ Transmission</label>
+        <select class="select">
+          <option>Manual</option>
+          <option>Automatic</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group row">
+      <div>
+        <label class="label">🚗 Vehicle year / model</label>
+        <input class="input" type="text" placeholder="2018">
+      </div>
+      <div>
+        <label class="label">🧱 Engine size (cc)</label>
+        <input class="input" type="number" placeholder="3000">
+      </div>
+    </div>
+
+    <div class="form-group row">
+      <div>
+        <label class="label">📏 Odometer (km)</label>
+        <input class="input" type="number" placeholder="120000">
+      </div>
+      <div>
+        <label class="label">🛠 Service due date</label>
+        <input class="input" type="date">
+      </div>
+    </div>
+
+    <div class="form-group row">
+      <div>
+        <label class="label">📅 Insurance expiry date</label>
+        <input class="input" type="date">
+      </div>
+      <div>
+        <label class="label">👤 Chassis number</label>
+        <input class="input" type="text" placeholder="1234567890ABCDEFGH">
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Documents</label>
+      <div class="upload-row">
+        <div class="upload-btn">
+          <span>⬆️</span>
+          <span>Upload STNK photo</span>
+        </div>
+        <div class="upload-btn">
+          <span>⬆️</span>
+          <span>Upload BPKB photo</span>
+        </div>
+        <div class="upload-btn">
+          <span>⬆️</span>
+          <span>Upload STNK ICO</span>
+        </div>
+        <div class="upload-btn">
+          <span>⬆️</span>
+          <span>Upload codec</span>
+        </div>
+      </div>
+      <div class="small" style="margin-top:6px;">
+        (These are just UI upload buttons – no real upload yet.)
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Number plate</label>
+      <input class="input" type="text" placeholder="ABC1234">
+    </div>
+  </div>
+</div>
+</body>
+</html>

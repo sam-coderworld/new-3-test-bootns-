@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scooter details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <nav>
+    <a href="index.html">Vehicle specs</a>
+    <a href="truck-details.html">Truck details</a>
+    <a href="scooter-details.html">Scooter details</a>
+  </nav>
+
+  <h1 class="page-title">Scooter – full info</h1>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Scooter</div>
+      <div class="pill">✅ Active</div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Weight max (kg)</label>
+      <input class="input" type="number" placeholder="80">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Max number of packages</label>
+      <input class="input" type="number" placeholder="3">
+    </div>
+
+    <div class="form-group">
+      <label class="label">Load limit (%)</label>
+      <div class="slider-row">
+        <input type="range" min="0" max="100" value="80">
+        <div class="percent-box">80%</div>
+      </div>
+      <div class="helper">Limit % (recommended 80%)<br>Do not go above 80%</div>
+    </div>
+
+    <div class="form-group row">
+      <div>
+        <label class="label">⛽ Fuel type</label>
+        <select class="select">
+          <option>Petrol</option>
+          <option>Electric</option>
+        </select>
+      </div>
+      <div>
+        <label class="label">⚙️ Transmission</label>
+        <select class="select">
+          <option>Automatic</option>
+          <option>Manual</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="label">Number plate</label>
+      <input class="input" type="text" placeholder="DK1234AB">
+    </div>
+  </div>
+</div>
+</body>
+</html>
